@@ -1,5 +1,5 @@
 # Windows installer
-$base = "https://raw.githubusercontent.com/aj-aditya19/error-explainer/main"
+$base = "https://raw.githubusercontent.com/aj-aditya19/ErrorX/main"
 $dir = "$HOME\.error-explainer"
 
 & python --version *> $null
