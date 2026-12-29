@@ -1,12 +1,3 @@
-#!/usr/bin/env python3
-"""Explain errors from any language or tool.
-
-  python explain_all.py python app.py       (runs the command)
-  python explain_all.py g++ main.cpp
-  node server.js 2>&1 | python explain_all.py   (reads piped output)
-
-Set ANTHROPIC_API_KEY to let an AI explain errors that no rule matches.
-"""
 import json
 import os
 import re
@@ -15,7 +6,6 @@ import subprocess
 import sys
 import urllib.request
 
-# (pattern, meaning, hint). Add your own lines here.
 RULES = [
     # C and C++
     (r"'(.+?)' was not declared|use of undeclared identifier '(.+?)'",
