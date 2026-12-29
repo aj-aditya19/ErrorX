@@ -1,5 +1,3 @@
-#!/usr/bin/env bash
-# Linux and Mac installer
 set -e
 BASE="${EXPLAIN_BASE:-https://raw.githubusercontent.com/aj-aditya19/ErrorX/main}"
 DIR="$HOME/.error-explainer"
@@ -14,7 +12,6 @@ case "$SHELL" in
   */zsh) RC="$HOME/.zshrc" ;;
   *) RC="$HOME/.bashrc" ;;
 esac
-# Add the auto-start line once, only for interactive terminals
 grep -q "error-explainer" "$RC" 2>/dev/null || \
   echo '[[ $- == *i* ]] && python3 "$HOME/.error-explainer/explain_shell.py" # error-explainer' >> "$RC"
 
