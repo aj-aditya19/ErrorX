@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Linux and Mac installer
 set -e
-BASE="${EXPLAIN_BASE:-https://raw.githubusercontent.com/aj-aditya19/error-explainer/main}"
+BASE="${EXPLAIN_BASE:-https://raw.githubusercontent.com/aj-aditya19/ErrorX/main}"
 DIR="$HOME/.error-explainer"
 
 command -v python3 >/dev/null || { echo "Install Python 3 first: https://python.org"; exit 1; }
