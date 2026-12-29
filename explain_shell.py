@@ -1,5 +1,3 @@
-#!/usr/bin/env python3
-"""A terminal that explains errors automatically. Keep next to explain_all.py."""
 import os
 import subprocess
 import sys
@@ -8,7 +6,6 @@ from explain_all import ask_ai, explain
 
 
 def run(command):
-    # Only errors (stderr) are captured; normal output and input() work as usual
     process = subprocess.Popen(
         command, shell=True, stderr=subprocess.PIPE, text=True,
         errors="replace", env={**os.environ, "LC_ALL": "C"})
